@@ -1,15 +1,4 @@
 export const company = { phoneDisplay: '+251 988 494 571' };
-export const fallbackFaqs = [
-  { q_en: 'How much does a website cost?', a_en: 'Pricing depends on pages and features. Simple business websites start from around 7,000 ETB. Send us a message for a free quote.', q_am: 'ድር ጣቢያ ስንት ያስከፍላል?', a_am: 'ዋጋው እንደ ገጾቹ ብዛት እና እንደ ተፈለጉ ባህሪያት ይለያያል። ቀላል የንግድ ድር ጣቢያዎች ከ7,000 ብር አካባቢ ይጀምራሉ።', keywords: 'cost price pricing website much birr etb quote ዋጋ ስንት ብር' },
-  { q_en: 'Can you build a school management system?', a_en: 'Yes. We build custom school systems: student records, attendance, grades, fees and parent dashboards.', q_am: 'የትምህርት ቤት አስተዳደር ሲስተም መገንባት ትችላላችሁ?', a_am: 'አዎ። የተማሪ መረጃ፣ ተገኝነት፣ ውጤት፣ ክፍያ እና የወላጅ ዳሽቦርድ ያለው ብጁ ሲስተም እንገነባለን።', keywords: 'school management system student attendance ትምህርት ቤት ሲስተም' },
-  { q_en: 'Do you offer social media management?', a_en: 'Yes. Content creation, posting schedules, paid ads and brand strategy for Facebook, Instagram, TikTok and Telegram.', q_am: 'የማኅበራዊ ሚዲያ አስተዳደር ትሰጣላችሁ?', a_am: 'አዎ። የይዘት ዝግጅት፣ የልጥፍ መርሐግብር፣ ማስታወቂያዎች እና የብራንድ ስልት እንሰጣለን።', keywords: 'social media management instagram facebook tiktok telegram ማኅበራዊ ሚዲያ' },
-  { q_en: 'Why do I need a website?', a_en: 'Customers search online before they buy. A website works 24/7, builds trust, shows your services and prices, and belongs to your business. We can build one for you.', q_am: 'ድር ጣቢያ ለምን ያስፈልገኛል?', a_am: 'ደንበኞች ከመግዛታቸው በፊት በኢንተርኔት ይፈልጋሉ። ድር ጣቢያ ቀኑን ሙሉ ይሠራል፣ እምነት ይገነባል፣ አገልግሎትዎንና ዋጋዎን ያሳያል። እኛ ልንሠራልዎ እንችላለን።', keywords: 'why need website weboste websit matter important benefit ለምን ድር ጣቢያ ያስፈልጋል ጥቅም' },
-  { q_en: 'Why do I need marketing?', a_en: 'Even a great business needs people to know about it. Marketing brings new customers, keeps existing ones coming back and makes your brand memorable.', q_am: 'ማርኬቲንግ ለምን ያስፈልገኛል?', a_am: 'ጥሩ ንግድም ቢሆን ሰዎች ሊያውቁት ይገባል። ማርኬቲንግ አዳዲስ ደንበኞችን ያመጣል፣ ነባሮቹ ተመልሰው እንዲመጡ ያደርጋል፣ ብራንድዎም እንዲታወስ ያደርጋል።', keywords: 'why need marketing matter important benefit customers brand ለምን ማርኬቲንግ ጥቅም' },
-  { q_en: 'Why do I need ads?', a_en: 'Ads reach the right people quickly, by location, age and interest. You control the budget and can measure the results.', q_am: 'ማስታወቂያ ለምን ያስፈልገኛል?', a_am: 'ማስታወቂያ ትክክለኛ ሰዎችን በቦታ፣ በዕድሜ እና በፍላጎት በፍጥነት ይደርሳል። በጀቱን እርስዎ ይወስናሉ፣ ውጤቱንም መለካት ይችላሉ።', keywords: 'why need ads advertising advertisement promote matter important ለምን ማስታወቂያ ጥቅም' },
-];
+export const fallbackFaqs = [];
 export const fallbackProjects = [];
-export const fallbackKnowledge = [
-  { title: 'About', content: 'Micore Solutions is a digital agency in Jimma, Ethiopia: websites, custom systems and social media marketing. WhatsApp +251 988 494 571.' },
-  { title: 'Why a website matters', content: 'Customers search online before buying. A website works 24/7, builds trust, shows services and prices, and belongs to the business, unlike a social media page.' },
-  { title: 'Why marketing and ads matter', content: 'Marketing brings new customers, keeps existing ones and builds brand recognition. Ads reach the right people by location, age and interest, with a controlled budget and measurable results.' },
-];
+export const fallbackKnowledge = [];
